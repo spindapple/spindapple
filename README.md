@@ -16,7 +16,7 @@ i might add more stuff to this later i think
   
   i also do nooottttt like vivsiepop stuff so if you like reallllyy like that stuff. like. be careful or whatever
   
-  im profic, what this means: fine with any stuff as long as it's fictional and safe. i have very strong real life morals but like and consume media with themes i will never support irl, but i dont bring this up unless its chill so 
+  im profic, what this means is that im fine with any stuff as long as it's fictional and safe. i have very strong real life morals but like and consume media with themes i will never support irl, but i dont bring this up unless its chill so 
 
   ocd friiicckkk
  
