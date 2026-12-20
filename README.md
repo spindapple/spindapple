@@ -4,6 +4,8 @@
 
 hi name is leaf or nettle. im a rabbit and a girl
 
+sp/sx548 intp rluei lfev phleg-mel
+
 most of the other stuff on my profile is from earlier in the year, and i think ive changed quite a bit, so dont mind it!
 
 i like pokemon, touhou, tsukumizu's works, made in abyss, phighting(roblox), tokyo revengers, limbus company, okegom, vocal synths, pikmin, other stuff.
@@ -14,7 +16,7 @@ i might add more stuff to this later i think
   <summary> byi kinda </summary>
   i will block transphobes, racists, ableists, sexists, homophobes and other people of that nature. i do not have a set dni other than that and will block freely
   
-  i also do nooottttt like vivsiepop stuff so if you like reallllyy like that stuff. like. be careful or whatever
+  i also do nooottttt like vivsiepop stuff or tcoaal so if you like reallllyy like that stuff. like. be careful or whatever sosorry.. if ur a close friend its fine probably
   
   im profic, what this means is that im fine with any stuff as long as it's fictional and safe. i have very strong real life morals but like and consume media with themes i will never support irl, but i dont bring this up unless its chill so 
 
