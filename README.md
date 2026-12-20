@@ -16,7 +16,7 @@ i might add more stuff to this later i think
   <summary> byi kinda </summary>
   i will block transphobes, racists, ableists, sexists, homophobes and other people of that nature. i do not have a set dni other than that and will block freely
   
-  i also do nooottttt like vivsiepop stuff or tcoaal so if you like reallllyy like that stuff. like. be careful or whatever sosorry.. if ur a close friend its fine probably
+  i also do nooottttt like vivsiepop stuff or tcoaal or bloodmoney (i dont even like that its on my profile) so if you like really like that stuff. like. be careful or whatever sosorry..
   
   im profic, what this means is that im fine with any stuff as long as it's fictional and safe. i have very strong real life morals but like and consume media with themes i will never support irl, but i dont bring this up unless its chill so 
 
