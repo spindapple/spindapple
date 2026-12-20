@@ -6,7 +6,7 @@ hi name is leaf or nettle. im a rabbit and a girl
 
 most of the other stuff on my profile is from earlier in the year, and i think ive changed quite a bit, so dont mind it!
 
-i like pokemon, touhou, tsukumizu's works, made in abyss, tokyo revengers, limbus company, okegom, vocal synths, pikmin, other stuff.
+i like pokemon, touhou, tsukumizu's works, made in abyss, phighting(roblox), tokyo revengers, limbus company, okegom, vocal synths, pikmin, other stuff.
 
 i might add more stuff to this later i think
 
