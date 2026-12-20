@@ -4,7 +4,7 @@
 
 hi name is leaf or nettle. im a rabbit and a girl
 
-most of the other stuff on my profile is from early this year, and i think ive changed quite a bit, so dont mind it!
+most of the other stuff on my profile is from earlier in the year, and i think ive changed quite a bit, so dont mind it!
 
 i like pokemon, touhou, limbus company, okegom, vocal synths, pikmin,  and other stuff. like the pics
 
